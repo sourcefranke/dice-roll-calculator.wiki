@@ -1,1 +1,1 @@
-Welcome to the dice-roll-calculator wiki!
+# Welcome to the Dice Roll Calculator Wiki!
